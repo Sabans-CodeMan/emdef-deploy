@@ -1,0 +1,1 @@
+import{j as a}from"./data-vendor-Kf9C-jgo.js";import{b1 as r}from"./index-yc1YzXgE.js";const o=({title:s,description:m})=>a.jsxs(r,{children:[a.jsx("title",{children:(s==null?void 0:s.trim())||"Saban Yazılım "}),a.jsx("meta",{name:"description",content:m??""})]});export{o as P};

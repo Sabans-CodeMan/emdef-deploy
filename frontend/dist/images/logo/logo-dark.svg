@@ -1,0 +1,61 @@
+<svg width="920" height="250" viewBox="0 0 920 250" xmlns="http://www.w3.org/2000/svg">
+
+  <style>
+    :root {
+      --text: #0b1a2a;
+      --ring: #94a3b8;
+
+      --pie1: #0f2f4a;
+      --pie2: #0f766e;
+
+      --bar: #2563eb;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #eef5ff;
+        --ring: #b6c2d1;
+
+        --pie1: #3b82f6;
+        --pie2: #2dd4bf;
+
+        --bar: #60a5fa;
+      }
+    }
+
+    .t { fill: var(--text); }
+  </style>
+
+  <!-- ICON (BÜYÜK + YAKIN + MERKEZLİ) -->
+  <g transform="translate(30,20)">
+
+    <circle cx="110" cy="100" r="85" fill="none" stroke="var(--ring)" stroke-width="1.4" opacity="0.8"></circle>
+
+    <!-- PIE -->
+    <path d="M110 100 L110 30 A70 70 0 0 1 180 120 Z" fill="var(--pie1)"></path>
+
+    <path d="M110 100 L180 120 A70 70 0 0 1 50 160 Z" fill="var(--pie2)"></path>
+
+    <!-- BAR CHART (büyütüldü) -->
+    <rect x="70" y="110" width="10" height="55" rx="2" fill="var(--bar)"></rect>
+    <rect x="90" y="90" width="10" height="75" rx="2" fill="var(--bar)"></rect>
+    <rect x="110" y="75" width="10" height="90" rx="2" fill="var(--bar)"></rect>
+    <rect x="130" y="95" width="10" height="70" rx="2" fill="var(--bar)"></rect>
+
+    <!-- center -->
+    <circle cx="110" cy="100" r="5" fill="var(--ring)"></circle>
+
+  </g>
+
+  <!-- TEXT (yaklaştırıldı ve büyütüldü) -->
+  <text x="300" y="105" font-size="46" font-family="'Palace Script MT', cursive" class="t">
+    EMDEF
+  </text>
+
+  <text x="305" y="150" font-size="26" font-family="Arial" font-weight="600" class="t">
+    Analiz Otomasyonu
+  </text>
+
+  <path d="M305 162 C430 185, 600 185, 760 155" fill="none" stroke="var(--ring)" stroke-width="1" opacity="0.7"></path>
+
+</svg>

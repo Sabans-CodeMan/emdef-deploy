@@ -1,0 +1,1 @@
+import{j as a}from"./data-vendor-Kf9C-jgo.js";import"./react-vendor-JqGf0bHC.js";function e(){return a.jsxs("div",{className:"p-6",children:[a.jsx("h1",{className:"text-2xl font-bold",children:"PDKS Dashboard"}),a.jsx("p",{className:"text-gray-500 mt-2",children:"Yakında..."})]})}export{e as default};

@@ -1,0 +1,64 @@
+<svg width="920" height="250" viewBox="0 0 920 250" xmlns="http://www.w3.org/2000/svg">
+
+  <style>
+    :root {
+      --text: #0b1a2a;
+      --ring: #94a3b8;
+
+      --pie1: #0f2f4a;   /* lacivert */
+      --pie2: #0f766e;   /* petrol yeşili */
+
+      --bar: #2563eb;    /* tek mavi */
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #eef5ff;
+        --ring: #b6c2d1;
+
+        --pie1: #3b82f6;
+        --pie2: #2dd4bf;
+
+        --bar: #60a5fa;
+      }
+    }
+
+    .t { fill: var(--text); }
+  </style>
+
+  <!-- ICON -->
+  <g transform="translate(70,55)">
+
+    <!-- outer ring -->
+    <circle cx="85" cy="85" r="70" fill="none" stroke="var(--ring)" stroke-width="1.2" opacity="0.8"></circle>
+
+    <!-- PIE CHART -->
+    <path d="M85 85 L85 25 A60 60 0 0 1 140 100 Z" fill="var(--pie1)" opacity="0.95"></path>
+
+    <path d="M85 85 L140 100 A60 60 0 0 1 60 135 Z" fill="var(--pie2)" opacity="0.95"></path>
+
+    <!-- BAR CHART -->
+    <rect x="55" y="95" width="8" height="40" rx="2" fill="var(--bar)"></rect>
+    <rect x="70" y="80" width="8" height="55" rx="2" fill="var(--bar)"></rect>
+    <rect x="85" y="70" width="8" height="65" rx="2" fill="var(--bar)"></rect>
+    <rect x="100" y="85" width="8" height="50" rx="2" fill="var(--bar)"></rect>
+
+    <!-- center -->
+    <circle cx="85" cy="85" r="4" fill="var(--ring)"></circle>
+
+  </g>
+
+  <!-- BRAND -->
+  <text x="240" y="108" font-size="44" font-family="'Palace Script MT', 'Edwardian Script ITC', 'Snell Roundhand', cursive" font-weight="400" class="t">
+    EMDEF
+  </text>
+
+  <!-- SUB TEXT -->
+  <text x="245" y="150" font-size="24" font-family="'Segoe UI Semibold', 'Arial', sans-serif" font-weight="600" letter-spacing="0.3" class="t">
+    Analiz Otomasyonu
+  </text>
+
+  <!-- underline -->
+  <path d="M245 160 C360 182, 520 182, 690 154" fill="none" stroke="var(--ring)" stroke-width="1" stroke-linecap="round" opacity="0.7"></path>
+
+</svg>
